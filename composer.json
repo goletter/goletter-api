@@ -19,6 +19,7 @@
         "goletter/hyperf-amqp": "^1.0",
         "goletter/hyperf-cache": "^1.0",
         "goletter/hyperf-docs": "^2.0",
+        "goletter/hyperf-exception-notify": "^1.0",
         "goletter/hyperf-observability": "^1.0",
         "goletter/hyperf-openapi": "^1.0",
         "goletter/hyperf-queue": "^1.0",
