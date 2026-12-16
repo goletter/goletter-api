@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "68086412e3ca5ac7a32a347915179008",
+    "content-hash": "a12b04ca97fd0fdfd9874355ef8561d2",
     "packages": [
         {
             "name": "96qbhy/hyperf-auth",
@@ -1583,79 +1583,6 @@
                 "source": "https://github.com/goletter/hyperf-openapi/tree/v1.0.5"
             },
             "time": "2026-11-09T14:47:55+00:00"
-        },
-        {
-            "name": "goletter/hyperf-queue",
-            "version": "v1.0.2",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/goletter/hyperf-queue.git",
-                "reference": "4c0d1f0ade45818ebe711289ebd6013bc304b124"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/goletter/hyperf-queue/zipball/4c0d1f0ade45818ebe711289ebd6013bc304b124",
-                "reference": "4c0d1f0ade45818ebe711289ebd6013bc304b124",
-                "shasum": ""
-            },
-            "require": {
-                "hyperf/async-queue": "~3.1.0",
-                "hyperf/codec": "~3.1.0",
-                "hyperf/collection": "~3.1.0",
-                "hyperf/command": "~3.1.0",
-                "hyperf/context": "~3.1.0",
-                "hyperf/contract": "~3.1.0",
-                "hyperf/coroutine": "~3.1.0",
-                "hyperf/process": "~3.1.0",
-                "hyperf/redis": "~3.1.0",
-                "hyperf/support": "~3.1.0",
-                "php": ">=8.1",
-                "psr/container": "^1.0 || ^2.0"
-            },
-            "require-dev": {
-                "friendsofphp/php-cs-fixer": "^3.0",
-                "mockery/mockery": "^1.0",
-                "phpstan/phpstan": "^1.0",
-                "phpunit/phpunit": "^10.0",
-                "swoole/ide-helper": "dev-master"
-            },
-            "type": "library",
-            "extra": {
-                "hyperf": {
-                    "config": "Goletter\\Queue\\ConfigProvider"
-                }
-            },
-            "autoload": {
-                "files": [
-                    "src/Functions.php"
-                ],
-                "psr-4": {
-                    "Goletter\\Queue\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "goletter",
-                    "email": "goletter@outlook.com"
-                }
-            ],
-            "description": "Millisecond-precision async queue driver for Hyperf, compatible with hyperf/async-queue.",
-            "keywords": [
-                "async-queue",
-                "delay",
-                "hyperf",
-                "millisecond",
-                "php"
-            ],
-            "support": {
-                "issues": "https://github.com/goletter/hyperf-queue/issues",
-                "source": "https://github.com/goletter/hyperf-queue/tree/v1.0.2"
-            },
-            "time": "2026-10-19T17:56:15+00:00"
         },
         {
             "name": "goletter/hyperf-resource",
@@ -14488,16 +14415,16 @@
         },
         {
             "name": "symfony/polyfill-php83",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php83.git",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce",
+                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
                 "shasum": ""
             },
             "require": {
@@ -14544,7 +14471,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php83/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php83/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -14564,7 +14491,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00"
+            "time": "2026-12-05T12:29:41+00:00"
         },
         {
             "name": "symfony/polyfill-php84",
