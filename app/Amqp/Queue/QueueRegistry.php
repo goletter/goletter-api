@@ -4,44 +4,17 @@ declare(strict_types=1);
 
 namespace App\Amqp\Queue;
 
-use Goletter\Amqp\Contract\QueueRegistryInterface;
-use Goletter\Amqp\Sharded\ShardedQueue;
+use Goletter\Amqp\Support\AbstractQueueRegistry;
 
 /**
- * 账户分片队列注册表：消费进程与运维命令共用。
+ * 分片队列注册表：消费进程与运维命令共用。
+ *
+ * 使用 amqp:make-queue 生成队列后会自动往 queues() 追加条目。
  */
-final class QueueRegistry implements QueueRegistryInterface
+final class QueueRegistry extends AbstractQueueRegistry
 {
-    /**
-     * @return array<string, class-string<ShardedQueue>>
-     */
-    public function all(): array
+    protected function queues(): array
     {
-        return [
-            'accountAdvReport' => AccountAdvReportQueue::class,
-            'accountInsight' => AccountInsightQueue::class,
-            'accountBind' => AccountBindQueue::class,
-            'accountDeduction' => AccountDeductionQueue::class,
-            'accountRecharge' => AccountRechargeQueue::class,
-            'accountReset' => AccountResetQueue::class,
-            'accountUnBind' => AccountUnBindQueue::class,
-            'notifyWebhook' => NotifyWebhookQueue::class,
-        ];
-    }
-
-    /**
-     * @return list<class-string<ShardedQueue>>
-     */
-    public function classes(): array
-    {
-        return array_values($this->all());
-    }
-
-    /**
-     * @return null|class-string<ShardedQueue>
-     */
-    public function get(string $name): ?string
-    {
-        return $this->all()[$name] ?? null;
+        return [];
     }
 }

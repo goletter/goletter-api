@@ -19,7 +19,6 @@
         "goletter/hyperf-amqp": "^1.0",
         "goletter/hyperf-cache": "^1.0",
         "goletter/hyperf-docs": "^2.0",
-        "goletter/hyperf-exception-notify": "^1.0",
         "goletter/hyperf-observability": "^1.0",
         "goletter/hyperf-openapi": "^1.0",
         "goletter/hyperf-server": "^2.10.10",
@@ -61,10 +60,7 @@
     },
     "autoload": {
         "psr-4": {
-            "App\\": "app/",
-            "Goletter\\Adv\\": "packages/goletter/hyperf-adv/src/",
-            "Goletter\\Akm\\": "packages/goletter/hyperf-akm/src/",
-            "Goletter\\Webhook\\": "packages/goletter/hyperf-webhook/src/"
+            "App\\": "app/"
         },
         "files": [
             "app/Helpers/Helper.php"
