@@ -12,6 +12,7 @@ declare(strict_types=1);
 
 namespace App\Exception\Handler;
 
+use App\Middleware\CorsMiddleware;
 use Goletter\Observability\Log\Log;
 use Hyperf\HttpMessage\Stream\SwooleStream;
 use Psr\Http\Message\ResponseInterface;
@@ -28,8 +29,8 @@ trait JsonResponseTrait
         // 异常不会再经过 CorsMiddleware，这里需要自行补跨域头
         return $response->withStatus($status)
             ->withHeader('Access-Control-Allow-Origin', '*')
-            ->withHeader('Access-Control-Allow-Methods', 'POST, GET, PUT, DELETE, OPTIONS')
-            ->withHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-Requested-With, Accept, X-Tenant-Id')
+            ->withHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS')
+            ->withHeader('Access-Control-Allow-Headers', CorsMiddleware::ALLOW_HEADERS)
             ->withHeader('Access-Control-Max-Age', '86400')
             ->withHeader('Content-Type', 'application/json; charset=utf-8')
             ->withBody(new SwooleStream($data));

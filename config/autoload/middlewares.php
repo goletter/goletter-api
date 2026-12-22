@@ -14,7 +14,10 @@ return [
         Goletter\Observability\Middleware\TraceMiddleware::class,
         Goletter\Observability\Middleware\AccessLogMiddleware::class,
         Goletter\Server\Middleware\RateLimitMiddleware::class,
-        Goletter\Server\Middleware\CorsMiddleware::class,
+        App\Middleware\CorsMiddleware::class,
+        // 加密通道：解密请求 / 加密响应 data（须在 Cors 之后、ResponseFormat 之前）
+        App\Middleware\SecureChannelMiddleware::class,
+
         Goletter\Server\Middleware\RequestDecryptMiddleware::class,
         Goletter\Server\Middleware\HeaderMiddleware::class,
         Goletter\Server\Middleware\LocaleMiddleware::class,
@@ -22,9 +25,11 @@ return [
         // Goletter\Server\Middleware\IdempotencyMiddleware::class,
         Goletter\Server\Middleware\ModelBindingMiddleware::class,
         // 其它项目访问本子模块：向平台校验 Token / 应用凭证
-        App\Middleware\PlatformAuthMiddleware::class,
+        // App\Middleware\PlatformAuthMiddleware::class,
         // 本模块 Admin：/api/admin/*
         App\Middleware\AuthMiddleWare::class,
+        // 加密通道会话首次绑定 门户:用户（须在鉴权之后）
+        App\Middleware\SecureChannelBindMiddleware::class,
     ],
 ];
 
