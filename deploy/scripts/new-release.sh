@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # -------------------------------------------------------------------
 # 新建发版目录：秒级时间 + 随机数 + 功能名
-# 用法: ./scripts/new-release.sh <功能名>
+# 用法: bash deploy/scripts/new-release.sh <功能名>
 # Windows PowerShell 请用: .\scripts\new-release.ps1 <功能名>
 # -------------------------------------------------------------------
 set -euo pipefail
@@ -10,7 +10,8 @@ export LANG="${LANG:-en_US.UTF-8}"
 export LC_ALL="${LC_ALL:-en_US.UTF-8}"
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ROOT_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
+# scripts → deploy → 仓库根
+ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 RELEASES_DIR="${ROOT_DIR}/releases"
 
 usage() {
@@ -57,7 +58,7 @@ set -euo pipefail
 
 ROOT_DIR="\$(cd "\$(dirname "\${BASH_SOURCE[0]}")/../.." && pwd)"
 cd "\$ROOT_DIR"
-DC=(docker compose -f docker/docker-compose.yml)
+DC=(docker compose -f deploy/docker/docker-compose.yml --project-directory deploy/docker)
 
 echo "========================================================="
 echo "开始发版: ${DIR_NAME}"
@@ -70,7 +71,7 @@ echo "[2/3] 执行自定义脚本 ..."
 # "\${DC[@]}" exec -T app_a php bin/hyperf.php xxx:fix
 
 echo "[3/3] 热更新服务 ..."
-bash docker/deploy.sh
+bash deploy/docker/deploy.sh
 
 echo "========================================================="
 echo "发版完成: ${DIR_NAME}"
