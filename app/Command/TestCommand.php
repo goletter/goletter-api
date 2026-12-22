@@ -7,7 +7,6 @@ namespace App\Command;
 use Hyperf\Command\Command as HyperfCommand;
 use Hyperf\Command\Annotation\Command;
 use Psr\Container\ContainerInterface;
-use function Goletter\HyperfExceptionNotify\exception_notify_report;
 
 #[Command]
 class TestCommand extends HyperfCommand
@@ -25,6 +24,6 @@ class TestCommand extends HyperfCommand
 
     public function handle()
     {
-        exception_notify_report('第三方回调签名校验失败：order_id=');
+        //
     }
 }

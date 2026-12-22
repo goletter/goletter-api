@@ -12,5 +12,5 @@ declare(strict_types=1);
 use function Hyperf\Support\env;
 
 return [
-    'enable' => filter_var(env('CRONTAB_ENABLE', true), FILTER_VALIDATE_BOOLEAN),
+    'enable' => filter_var(env('CRONTAB_ENABLE', false), FILTER_VALIDATE_BOOLEAN),
 ];
