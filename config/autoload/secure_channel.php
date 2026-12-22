@@ -5,7 +5,7 @@ declare(strict_types=1);
 use function Hyperf\Support\env;
 
 /**
- * 会话级加密通道（RSA 握手 + AES-256-GCM）。
+ * 会话级加密通道（RSA 握手 + AES-256-GCM），由 goletter/hyperf-secure 提供。
  *
  * 生成 RSA 私钥：php bin/hyperf.php secure-channel:keygen
  */

@@ -16,7 +16,7 @@ return [
         Goletter\Server\Middleware\RateLimitMiddleware::class,
         App\Middleware\CorsMiddleware::class,
         // 加密通道：解密请求 / 加密响应 data（须在 Cors 之后、ResponseFormat 之前）
-        App\Middleware\SecureChannelMiddleware::class,
+        Goletter\Secure\Middleware\SecureChannelMiddleware::class,
 
         Goletter\Server\Middleware\RequestDecryptMiddleware::class,
         Goletter\Server\Middleware\HeaderMiddleware::class,
@@ -29,7 +29,7 @@ return [
         // 本模块 Admin：/api/admin/*
         App\Middleware\AuthMiddleWare::class,
         // 加密通道会话首次绑定 门户:用户（须在鉴权之后）
-        App\Middleware\SecureChannelBindMiddleware::class,
+        Goletter\Secure\Middleware\SecureChannelBindMiddleware::class,
     ],
 ];
 
