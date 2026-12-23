@@ -1439,16 +1439,16 @@
         },
         {
             "name": "goletter/hyperf-secure",
-            "version": "v1.1.0",
+            "version": "v1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/goletter/hyperf-secure.git",
-                "reference": "303498ead3e49752935ed438be1c51609424e6c9"
+                "reference": "aaf2215ccaccc6ff417d75bbc2e0ce124ce50cf1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/goletter/hyperf-secure/zipball/303498ead3e49752935ed438be1c51609424e6c9",
-                "reference": "303498ead3e49752935ed438be1c51609424e6c9",
+                "url": "https://api.github.com/repos/goletter/hyperf-secure/zipball/aaf2215ccaccc6ff417d75bbc2e0ce124ce50cf1",
+                "reference": "aaf2215ccaccc6ff417d75bbc2e0ce124ce50cf1",
                 "shasum": ""
             },
             "require": {
@@ -1501,9 +1501,9 @@
             ],
             "support": {
                 "issues": "https://github.com/goletter/hyperf-secure/issues",
-                "source": "https://github.com/goletter/hyperf-secure/tree/v1.1.0"
+                "source": "https://github.com/goletter/hyperf-secure/tree/v1.1.1"
             },
-            "time": "2026-12-22T16:10:25+00:00"
+            "time": "2026-12-23T06:27:56+00:00"
         },
         {
             "name": "goletter/hyperf-server",
