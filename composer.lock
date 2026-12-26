@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "949beebe5afbc4a88800c9f89a67fe08",
+    "content-hash": "ed0adafebfc2440b32e7a683778b0763",
     "packages": [
         {
             "name": "96qbhy/hyperf-auth",
@@ -986,77 +986,6 @@
             "time": "2020-11-24T22:02:12+00:00"
         },
         {
-            "name": "friendsofhyperf/cache",
-            "version": "v3.1.79",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/friendsofhyperf/cache.git",
-                "reference": "c918e7cb0d06828acd89328bd5850f97b24e51ed"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/friendsofhyperf/cache/zipball/c918e7cb0d06828acd89328bd5850f97b24e51ed",
-                "reference": "c918e7cb0d06828acd89328bd5850f97b24e51ed",
-                "shasum": ""
-            },
-            "require": {
-                "hyperf/cache": "~3.1.0",
-                "hyperf/collection": "~3.1.0",
-                "hyperf/context": "~3.1.0",
-                "hyperf/macroable": "~3.1.0",
-                "hyperf/support": "~3.1.0",
-                "hyperf/tappable": "~3.1.0",
-                "nesbot/carbon": "^2.0 || ^3.0"
-            },
-            "suggest": {
-                "friendsofhyperf/lock": "Required to use lock function.(~3.1.0)",
-                "hyperf/coroutine": "Required to use defer function.(~3.1.0)"
-            },
-            "type": "library",
-            "extra": {
-                "hyperf": {
-                    "config": "FriendsOfHyperf\\Cache\\ConfigProvider"
-                }
-            },
-            "autoload": {
-                "psr-4": {
-                    "FriendsOfHyperf\\Cache\\": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "huangdijia",
-                    "email": "huangdijia@gmail.com"
-                }
-            ],
-            "description": "The cache component for Hyperf.",
-            "keywords": [
-                "hyperf",
-                "v3.1"
-            ],
-            "support": {
-                "docs": "https://docs.hdj.me",
-                "issues": "https://github.com/friendsofhyperf/components/issues",
-                "pull-request": "https://github.com/friendsofhyperf/components/pulls",
-                "source": "https://github.com/friendsofhyperf/components"
-            },
-            "funding": [
-                {
-                    "url": "https://hdj.me/sponsors/",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/huangdijia",
-                    "type": "github"
-                }
-            ],
-            "time": "2026-06-07T13:37:26+00:00"
-        },
-        {
             "name": "goletter/hyperf-amqp",
             "version": "v1.1.7",
             "source": {
@@ -1507,16 +1436,16 @@
         },
         {
             "name": "goletter/hyperf-server",
-            "version": "v2.10.35",
+            "version": "v2.10.36",
             "source": {
                 "type": "git",
                 "url": "https://github.com/goletter/hyperf-server.git",
-                "reference": "3e11ea4dfca3539f1eef5a973e7a65f3202db73c"
+                "reference": "30886283d09f0715161d2ca84430e439c129118f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/goletter/hyperf-server/zipball/3e11ea4dfca3539f1eef5a973e7a65f3202db73c",
-                "reference": "3e11ea4dfca3539f1eef5a973e7a65f3202db73c",
+                "url": "https://api.github.com/repos/goletter/hyperf-server/zipball/30886283d09f0715161d2ca84430e439c129118f",
+                "reference": "30886283d09f0715161d2ca84430e439c129118f",
                 "shasum": ""
             },
             "require": {
@@ -1527,6 +1456,7 @@
                 "goletter/hyperf-utils": "^1.0",
                 "hyperf/filesystem": "^3.1",
                 "hyperf/flysystem-oss": "^1.4",
+                "hyperf/process": "^3.1",
                 "hyperf/server": "^3.1",
                 "php": ">=8.0"
             },
@@ -1567,9 +1497,9 @@
             ],
             "support": {
                 "issues": "https://github.com/goletter/hyperf-server/issues",
-                "source": "https://github.com/goletter/hyperf-server/tree/v2.10.35"
+                "source": "https://github.com/goletter/hyperf-server/tree/v2.10.36"
             },
-            "time": "2026-11-17T07:29:52+00:00"
+            "time": "2026-12-24T18:07:55+00:00"
         },
         {
             "name": "goletter/hyperf-sls-log",
